@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TernakKU</string>
+    <string name="tagline">Kelola katalog ternak dalam satu aplikasi</string>
+
+    <!-- Login -->
+    <string name="login_masuk_judul">Masuk ke akun anda</string>
+    <string name="login_daftar_judul">Buat akun baru</string>
+    <string name="label_username">Username</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="aksi_masuk">Masuk</string>
+    <string name="aksi_daftar">Daftar</string>
+    <string name="login_belum_punya">Belum punya akun?</string>
+    <string name="login_sudah_punya">Sudah punya akun?</string>
+
+    <!-- Katalog -->
+    <string name="home_judul">Katalog Ternak</string>
+    <string name="home_jumlah">%1$d ternak terdaftar</string>
+    <string name="home_cari">Cari nama atau jenis ternak</string>
+    <string name="aksi_hapus_cari">Hapus pencarian</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_tersedia">Tersedia</string>
+    <string name="filter_terjual">Terjual</string>
+    <string name="katalog_tersedia">%1$d siap dijual</string>
+    <string name="katalog_total">dari total %1$d ternak di katalog</string>
+    <string name="katalog_kosong_judul">Belum ada data ternak</string>
+    <string name="katalog_kosong_isi">Tekan tombol + untuk menambah data ternak pertama</string>
+    <string name="katalog_tidak_cocok_judul">Tidak ada ternak yang cocok</string>
+    <string name="katalog_tidak_cocok_isi">Coba ubah kata kunci atau filter status</string>
+    <string name="aksi_coba_lagi">Coba lagi</string>
+
+    <!-- Status -->
+    <string name="status_tersedia">Tersedia</string>
+    <string name="status_terjual">Terjual</string>
+
+    <!-- Detail -->
+    <string name="detail_judul">Detail Ternak</string>
+    <string name="detail_jenis">Jenis</string>
+    <string name="detail_tanggal">Tanggal lahir</string>
+    <string name="detail_harga">Harga</string>
+    <string name="detail_id">ID katalog</string>
+    <string name="detail_gagal">Data tidak dapat dimuat</string>
+    <string name="detail_ubah">Ubah data</string>
+    <string name="detail_hapus">Hapus ternak</string>
+    <string name="hapus_judul">Hapus data ternak?</string>
+    <string name="hapus_isi">Data yang sudah dihapus tidak dapat dikembalikan.</string>
+    <string name="aksi_hapus">Hapus</string>
+    <string name="aksi_batal">Batal</string>
+
+    <!-- Form -->
+    <string name="entry_judul">Tambah Ternak</string>
+    <string name="edit_judul">Ubah Data Ternak</string>
+    <string name="form_identitas">Identitas ternak</string>
+    <string name="form_nama">Nama ternak</string>
+    <string name="form_nama_contoh">Contoh: Sapi Limosin 01</string>
+    <string name="form_jenis">Jenis</string>
+    <string name="form_penjualan">Data penjualan</string>
+    <string name="form_tanggal">Tanggal lahir</string>
+    <string name="form_tanggal_contoh">YYYY-MM-DD</string>
+    <string name="form_tanggal_bantuan">Boleh dikosongkan bila belum diketahui</string>
+    <string name="form_harga">Harga</string>
+    <string name="form_harga_contoh">21500000</string>
+    <string name="form_harga_bantuan">Masukkan harga dalam rupiah</string>
+    <string name="form_status">Status</string>
+    <string name="form_simpan">Simpan ternak</string>
+    <string name="form_simpan_ubah">Simpan perubahan</string>
+
+    <!-- Umum -->
+    <string name="aksi_kembali">Kembali</string>
+    <string name="aksi_keluar">Keluar</string>
+    <string name="aksi_tambah_ternak">Tambah ternak</string>
+    <string name="aksi_ubah">Ubah</string>
+</resources>
